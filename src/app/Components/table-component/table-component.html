@@ -1,0 +1,44 @@
+<kendo-grid
+  [data]="appointments"
+  [pageSize]="5"
+  [pageable]="true"
+ 
+  [height]="500">
+
+  <kendo-grid-column field="id" title="#" [width]="70">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="fullName" title="Full Name">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="gender" title="Gender" [width]="120">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="age" title="Age" [width]="100">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="phone" title="Phone">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="email" title="Email">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="department" title="Department">
+  </kendo-grid-column>
+
+  <kendo-grid-column field="appointmentDate" title="Appointment Date" [width]="160">
+    <ng-template kendoGridCellTemplate let-dataItem>
+      {{ dataItem.appointmentDate | date:'dd-MM-yyyy' }}
+    </ng-template>
+  </kendo-grid-column>
+
+  <kendo-grid-column field="symptoms" title="Symptoms">
+  </kendo-grid-column>
+
+</kendo-grid>
+
+@if (appointments.length === 0) {
+  <div class="alert alert-info mt-3">
+    No appointments registered yet.
+  </div>
+}

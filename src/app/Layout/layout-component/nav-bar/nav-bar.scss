@@ -1,0 +1,129 @@
+/* ===== NAVBAR WRAPPER ===== */
+.header_section {
+  background: linear-gradient(135deg, #3ac4ce, #3ac4ce);
+  padding: 0.8rem 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+}
+
+/* ===== CONTAINER FIX ===== */
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* ===== BRAND ===== */
+.navbar-brand {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #ffffff;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.navbar-brand:hover {
+  color: #ffc107;
+}
+
+/* ===== NAV LINKS WRAPPER ===== */
+.navbar-nav {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+/* ===== NAV LINKS ===== */
+.nav-link {
+  position: relative;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #ffffff;
+  text-decoration: none;
+  cursor: pointer;
+  padding: 6px 8px;
+  transition: all 0.3s ease;
+}
+
+/* Hover Effect */
+.nav-link:hover {
+  color: #ffc107;
+}
+
+/* Underline Animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0%;
+  height: 2px;
+  background-color: #ffc107;
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* ===== LOGOUT SPECIAL STYLE ===== */
+.nav-link:last-child {
+  background-color: #ffffff;
+  color: #0d6efd !important;
+  padding: 6px 14px;
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.nav-link:last-child:hover {
+  background-color: #ffc107;
+  color: #000 !important;
+}
+
+/* ===== MOBILE RESPONSIVE FIX ===== */
+@media (max-width: 991px) {
+
+  .navbar-nav {
+    flex-direction: column;
+    gap: 0;
+    align-items: center;
+    padding-top: 15px;
+  }
+
+  .nav-item {
+    width: 100%;
+    text-align: center;
+  }
+
+  .nav-link {
+    display: block;
+    padding: 12px 0;
+  }
+
+  /* Remove underline animation in mobile */
+  .nav-link::after {
+    display: none;
+  }
+
+  .navbar-collapse {
+    background: #3ac4ce;
+    border-radius: 8px;
+    margin-top: 10px;
+  }
+
+  .nav-link:last-child {
+    margin-top: 10px;
+  }
+}
+
+/* ===== FIX HAMBURGER ICON ===== */
+.navbar-toggler {
+  border: none;
+}
+
+.navbar-toggler:focus {
+  box-shadow: none;
+}
+
+.navbar-toggler-icon {
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='white' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+}

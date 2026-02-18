@@ -1,0 +1,40 @@
+.dashboard-container {
+  padding: 40px 20px;
+}
+
+.welcome-section {
+  margin-bottom: 50px;
+}
+
+.welcome-text {
+  font-size: 28px;
+  color: #6c757d;
+}
+
+.system-title {
+  font-size: 32px;
+  font-weight: 700;
+  margin-top: 10px;
+}
+
+.subtitle {
+  color: #888;
+  font-size: 16px;
+  margin-top: 8px;
+}
+
+.action-card {
+  border-radius: 12px;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.action-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.action-btn {
+  margin-top: 15px;
+  font-weight: 500;
+}

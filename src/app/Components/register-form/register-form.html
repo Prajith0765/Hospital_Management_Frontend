@@ -1,0 +1,162 @@
+<section class="register_section">
+  <div class="container"> 
+    <div class="form_wrapper"> 
+      <h2 class="form_title">Patient Appointment Registration</h2>
+
+<form 
+  class="register_form"
+  [formGroup]="registerForm"
+  (ngSubmit)="onSubmit()">
+
+  <!-- Full Name -->
+  <div class="form_group">
+    <label>
+      Full Name <span class="required">*</span>
+    </label>
+
+    <input 
+      type="text"
+      formControlName="fullName"
+      placeholder="Enter your full name"
+      [class.invalid]="registerForm.get('fullName')?.invalid && registerForm.get('fullName')?.touched" />
+
+    <small class="error"
+      *ngIf="registerForm.get('fullName')?.invalid && registerForm.get('fullName')?.touched">
+      Full Name is required
+    </small>
+  </div>
+
+  <!-- Gender -->
+  <div class="form_group">
+    <label>
+      Gender <span class="required">*</span>
+    </label>
+
+    <select 
+      formControlName="gender"
+      [class.invalid]="registerForm.get('gender')?.invalid && registerForm.get('gender')?.touched">
+
+      <option value="">Select Gender</option>
+      <option>Male</option>
+      <option>Female</option>
+      <option>Other</option>
+    </select>
+
+    <small class="error"
+      *ngIf="registerForm.get('gender')?.invalid && registerForm.get('gender')?.touched">
+      Gender is required
+    </small>
+  </div>
+
+  <!-- Age -->
+  <div class="form_group">
+    <label>
+      Age <span class="required">*</span>
+    </label>
+
+    <input 
+      type="number"
+      formControlName="age"
+      [class.invalid]="registerForm.get('age')?.invalid && registerForm.get('age')?.touched" />
+
+    <small class="error"
+      *ngIf="registerForm.get('age')?.invalid && registerForm.get('age')?.touched">
+      Enter valid age
+    </small>
+  </div>
+
+  <!-- Phone -->
+  <div class="form_group">
+    <label>
+      Phone <span class="required">*</span>
+    </label>
+
+    <input 
+      type="tel"
+      formControlName="phone"
+      [class.invalid]="registerForm.get('phone')?.invalid && registerForm.get('phone')?.touched" />
+
+    <small class="error"
+      *ngIf="registerForm.get('phone')?.invalid && registerForm.get('phone')?.touched">
+      Enter valid 10-digit phone number
+    </small>
+  </div>
+
+  <!-- Email -->
+  <div class="form_group">
+    <label>
+      Email
+    </label>
+
+    <input 
+      type="email"
+      formControlName="email"
+       />
+  </div>
+
+  <!-- Department -->
+  <div class="form_group">
+    <label>
+      Department <span class="required">*</span>
+    </label>
+
+    <select 
+      formControlName="department"
+      [class.invalid]="registerForm.get('department')?.invalid && registerForm.get('department')?.touched">
+
+      <option value="">Select Department</option>
+      <option>Cardiology</option>
+      <option>Neurology</option>
+      <option>Orthopedics</option>
+      <option>Pediatrics</option>
+    </select>
+
+    <small class="error"
+      *ngIf="registerForm.get('department')?.invalid && registerForm.get('department')?.touched">
+      Department is required
+    </small>
+  </div>
+
+  <!-- Appointment Date -->
+  <div class="form_group">
+    <label>
+      Appointment Date <span class="required">*</span>
+    </label>
+
+    <input 
+      type="date"
+      formControlName="appointmentDate"
+      [class.invalid]="registerForm.get('appointmentDate')?.invalid && registerForm.get('appointmentDate')?.touched" />
+
+    <small class="error"
+      *ngIf="registerForm.get('appointmentDate')?.invalid && registerForm.get('appointmentDate')?.touched">
+      Appointment date is required
+    </small>
+  </div>
+
+  <!-- Symptoms -->
+  <div class="form_group full_width">
+    <label>
+      Symptoms
+    </label>
+
+    <textarea
+  rows="2"
+  formControlName="symptoms"></textarea>
+
+  </div>
+
+  <!-- Submit -->
+  <div class="form_group full_width">
+    <button 
+      type="submit" 
+      class="submit_btn"
+      >
+      Register Appointment
+    </button>
+  </div>
+
+</form>
+</div> 
+</div>
+</section>

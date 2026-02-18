@@ -1,0 +1,103 @@
+.register_section {
+  padding: 3rem 0;
+  background: #f4f6f9;
+}
+
+.form_wrapper {
+  max-width: 700px;
+  margin: auto;
+  background: #ffffff;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+}
+
+.form_title {
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #0d6efd;
+}
+
+.register_form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form_group {
+  display: flex;
+  flex-direction: column;
+}
+
+.form_group label {
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.form_group input,
+.form_group select,
+.form_group textarea {
+  padding: 8px 10px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 0.9rem;
+  transition: 0.3s ease;
+}
+
+.form_group input:focus,
+.form_group select:focus,
+.form_group textarea:focus {
+  border-color: #0d6efd;
+  outline: none;
+  box-shadow: 0 0 4px rgba(13, 110, 253, 0.4);
+}
+
+.full_width {
+  grid-column: span 2;
+}
+
+.submit_btn {
+  padding: 10px;
+  background: #0d6efd;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.submit_btn:hover {
+  background: #0b5ed7;
+}
+
+@media (max-width: 768px) {
+  .register_form {
+    grid-template-columns: 1fr;
+  }
+
+  .full_width {
+    grid-column: span 1;
+  }
+}
+.required {
+  color: red;
+  margin-left: 4px;
+}
+
+.error {
+  color: red;
+  font-size: 0.75rem;
+  margin-top: 4px;
+}
+
+.invalid {
+  border: 1px solid red !important;
+}
+
+.submit_btn:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+}
